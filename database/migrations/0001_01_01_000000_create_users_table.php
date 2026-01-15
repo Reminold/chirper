@@ -21,6 +21,14 @@ return new class extends Migration
             $table->timestamps();
         });
 
+        /*
+        \DB::table('chirps')->insert([
+            'message' => 'My first chirp in the database!',
+            'created_at' => now(),
+            'updated_at' => now(),
+            ]);
+        */
+
         Schema::create('password_reset_tokens', function (Blueprint $table) {
             $table->string('email')->primary();
             $table->string('token');
